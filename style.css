@@ -1,0 +1,96 @@
+body {
+  background-color: #F7E9B9;
+  font-family: 'Montserrat', sans-serif;
+  display: flex;
+  flex-direction: column;
+  color: #2A5510;
+  gap: 50px;
+  margin: 0;
+}
+
+main {
+  width: 90%;
+  max-width: 600px;
+  margin: 64px auto;
+  align-self: center;
+}
+
+.top-info {
+  display: flex;
+  gap: 10px;
+  padding: 0;
+  margin: 0;
+  flex-wrap: wrap;
+}
+
+hr {
+  height: 20px;
+  align-self: flex-end;
+  margin: 0;
+  border: 0.5px solid;
+}
+
+.top-info p {
+  margin: 0;
+  display: flex;
+  align-items: center;
+  font-size: 21px;
+}
+
+#adviceSection {
+  margin-top: 60px;
+  margin-bottom: 13px;
+}
+
+img {
+  height: auto;
+  width: 73px;
+  margin-bottom: 18px;
+}
+
+.advice-text {
+  font-size: 37px;
+  font-weight: 700;
+  margin: 0;
+  text-align: center;
+}
+
+.weekly-temp div {
+  display: flex;
+  justify-content: space-between;
+  font-size: 21px;
+  border-bottom: 1px dashed #707070;
+}
+
+.weekly-temp p {
+  margin: 0;
+  padding: 8px 0;
+}
+
+/* --- RESPONSIVE FIXES --- */
+@media (max-width: 480px) {
+  body {
+    gap: 30px;
+  }
+
+  main {
+    width: 95%;
+    margin: 32px auto;
+  }
+
+  .top-info p {
+    font-size: 16px;
+  }
+
+  img {
+    width: 55px;
+  }
+
+  .advice-text {
+    font-size: 26px;
+  }
+
+  .weekly-temp div {
+    font-size: 16px;
+  }
+}
